@@ -12,9 +12,9 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.7
-      - run: unzip -o "launcher(1).zip"
       - run: gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with:
           name: Birdroid
           path: app/build/outputs/apk/debug/app-debug.apk
+        
